@@ -1,7 +1,6 @@
 
-
 <?php
-//1
+
 echo "Question number 1:";
 echo"<br>";
 $principal =100;
@@ -79,20 +78,3 @@ for ($i = 1; $i <= 4; $i++) {
     echo "<br>";
 }
 ?>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

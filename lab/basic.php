@@ -1,10 +1,6 @@
 
 <?php
 
-
-
-
-
 //1
 echo "Question number 1:";
 echo"<br>";
@@ -150,13 +146,6 @@ for($i = 1; $i <= 3; $i++)
 }
 echo"<br>";
 echo"<br>";
-
-
-
-
-
-
-
 
 
 
